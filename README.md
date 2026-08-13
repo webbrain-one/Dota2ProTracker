@@ -1,3 +1,5 @@
+
+
 # Dota2ProTracker
 Python project that uses the public steam web api for Dota 2 to log high MMR games and track professional player's games
 
@@ -18,4 +20,4 @@ Run *create_db.py* to create the database. However, a newly created database wil
 
 Run *match_logger.py* to fetch new high MMR games and add them to the database.
 
-Run *app.py* to run the flask server. Open 127.0.0.1:5000/matches to see matches.
+Run *app.py* to run the flask server. Open 127.0.0.1:5000/ to see matches.
